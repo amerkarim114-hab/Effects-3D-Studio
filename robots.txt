@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://effects-3d-studio/sitemap.xml
